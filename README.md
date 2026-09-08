@@ -1,5 +1,11 @@
 # millennial-investment-tracker
 
+> **Status: design document, no code.** This repository holds the product
+> concept, feature list and intended architecture for an iOS app. Nothing
+> below has been implemented here: there is no Xcode project to open, and
+> the checked boxes describe the design, not shipped features. It stays
+> public as a record of the idea.
+
 
 💰 **Millennial Women Investment Tracker**
 A modern iOS investment portfolio tracker designed specifically for millennial women, combining financial empowerment with an intuitive, celebration-focused user experience.
